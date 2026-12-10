@@ -2,7 +2,7 @@ name: Checking workflow
 on:
     push:
 jobs:
-    chechking-jobs:
+    checking-jobs:
         runs-on: windows-latest
         steps:
             - name: checking
@@ -13,3 +13,6 @@ jobs:
 
             - name: checking js file
               run: test -f script.js
+
+            - name: checking node file
+              run: node --check script.js
