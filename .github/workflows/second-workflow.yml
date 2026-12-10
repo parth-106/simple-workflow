@@ -1,0 +1,13 @@
+name: second workflow
+on: push
+jobs:
+    second-job:
+        runs-on: windows-latest
+        steps:
+            - name: "welcome"
+              run: echo "welcome to my second workflow step by step"
+    third-job:
+        runs-on: windows-latest
+        steps:
+            - name: "bye"
+              run: echo "bye steps one"
