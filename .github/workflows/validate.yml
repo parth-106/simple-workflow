@@ -1,0 +1,15 @@
+name: Checking workflow
+on:
+    push:
+jobs:
+    chechking-jobs:
+        runs-on: windows-latest
+        steps:
+            - name: checking
+              uses: actions/checkout@v3
+
+            - name: checking html file
+              run: test -f index.html
+
+            - name: checking js file
+              run: test -f script.js
