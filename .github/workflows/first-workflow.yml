@@ -6,5 +6,10 @@ jobs:
     steps:
       - name: Hello Github Action
         run: echo "this is my first workflow in github action"
+
       - name: Bye Github Action
         run: echo "bye github action"
+
+      - name: failed Github Action
+        run: exit 1
+

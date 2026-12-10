@@ -6,6 +6,7 @@ on:
       - completed
 jobs:
     code-html:
+        if: ${{github.event.workflow_run.conclusion == 'success'}}
         runs-on: windows-latest
         steps:
             - name: html-repo-code
@@ -14,6 +15,7 @@ jobs:
             - name: checking html files
               run: test -f index.html
     code-js:
+        if: ${{github.event.workflow_run.conclusion == 'success'}}
         runs-on: windows-latest
         steps:
             - name: js-repo-code
