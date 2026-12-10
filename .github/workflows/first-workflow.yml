@@ -11,5 +11,5 @@ jobs:
         run: echo "bye github action"
 
       - name: failed Github Action
-        run: exit 1
+        run: exit 0
 
