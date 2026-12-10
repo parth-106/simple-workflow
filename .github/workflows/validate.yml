@@ -1,6 +1,5 @@
 name: Checking workflow
-on:
-    push:
+on: workflow_dispatch
 jobs:
     checking-jobs:
         runs-on: windows-latest

@@ -1,0 +1,31 @@
+name: code check
+on: push
+jobs:
+    code-html:
+        runs-on: windows-latest
+        steps:
+            - name: html-repo-code
+              uses: actions/checkout@v3
+
+            - name: checking html files
+              run: test -f index.html
+    code-js:
+        runs-on: windows-latest
+        steps:
+            - name: js-repo-code
+              uses: actions/checkout@v3
+
+            - name: checking js files
+              run: test -f script.js
+    code-node:
+        needs: [code-html, code-js]
+        runs-on: windows-latest
+        steps:
+            - name: node-repo-code
+              uses: actions/checkout@v3
+
+            - name: checking node files
+              run: node --check script.js
+
+            - name: validate html code
+              run: npx htmlint index.html
